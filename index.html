@@ -1,0 +1,47 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>TIM · Time is Money</title><link rel="stylesheet" href="tim.css">
+<header><a class="logo" href="./index.html"><i></i>TIM</a><nav><a href="#screens">Screens</a><a href="#tour">Explore</a><a href="#release">Availability</a><button id="login">Sign-in demo ↗</button></nav></header>
+<main><section class="hero"><div><small>TIME IS MONEY　 /　 PRE-RELEASE</small>
+<h1>Know what<br>your time<br>is <em>worth.</em></h1>
+<p>See your earnings as you work. Track breaks, check overtime and plan your next paycheck, even offline.</p>
+<a class="action" href="#preview">Explore a shift ↓</a></div>
+<article id="preview"><div class="row"><strong>Today</strong><small>INTERACTIVE SAMPLE</small></div>
+<p>Studio assistant　·　$20 / hour</p>
+<div class="dial"><div aria-live="polite"><span>Estimated gross</span><b id="gross">$120.00</b><span id="duration">6h paid</span></div></div>
+<label for="hours">Shift length <output id="length">6h</output></label>
+<input id="hours" type="range" min="1" max="10" step=".5" value="6">
+<div class="row"><span>30 min break</span><button aria-pressed="false" id="breakMode">Paid ⇄</button></div>
+<aside>Sample uses straight time before taxes. Nothing is saved.</aside></article></section>
+<section class="band" id="screens" aria-labelledby="screen-title">
+<small>01　 /　 INSIDE TIM</small>
+<h2 id="screen-title">From clock-in to <em>payday.</em></h2>
+<p>Actual iPhone simulator screens from the development build. Each shows a separate example with sample amounts. Select a screen to enlarge it.</p>
+<div class="gallery">
+<figure><a href="today.png"><img src="today.png" alt="Enlarge Today showing 40 hours and $800 estimated gross" loading="lazy"></a><figcaption><strong>Today</strong>See hours, gross pay and the weekly overtime threshold together.</figcaption></figure>
+<figure><a href="shifts.png"><img src="shifts.png" alt="Enlarge Shifts showing logged days and a missed shift shortcut" loading="lazy"></a><figcaption><strong>Shifts</strong>Check the week, add missed time or repeat a shift as an editable draft.</figcaption></figure>
+<figure><a href="plan.png"><img src="plan.png" alt="Enlarge Plan showing a $100 transit target equivalent to five hours at $20 per hour" loading="lazy"></a><figcaption><strong>Plan</strong>See how many hours a target represents and how your allocation affects the time to fund it.</figcaption></figure>
+</div></section>
+<section id="tour" class="band" aria-labelledby="tour-title">
+<small>02　 /　 PRODUCT TOUR</small>
+<h2 id="tour-title">One shift, <em>three views.</em></h2>
+<p>Follow a sample six-hour shift at $20 an hour with a 30-minute unpaid break. Open each view to see where the time goes.</p>
+<div class="story">
+<details name="feature" open><summary>Shifts</summary>
+<div><small>PAID TIME</small><strong>5h 30m</strong><p>Clock in at 9 am, finish at 3 pm. The unpaid break comes out of paid time. A paid break would keep all six hours.</p><a href="#preview">Try a different shift ↑</a></div></details>
+<details name="feature"><summary>Pay</summary>
+<div><small>ESTIMATED GROSS</small><strong>$110.00</strong><p>At straight time, 5½ hours earns $110 before taxes. In TIM, preview the effect of planned shifts without adding them to recorded hours.</p></div></details>
+<details name="feature"><summary>Plan</summary>
+<div><small>TIME FOR A $100 TARGET</small><strong>5 hours</strong><p>At $20 per hour before deductions, a $100 goal takes five paid hours. Use this as a planning estimate. No money moves.</p></div></details>
+</div></section>
+<section id="release"><small>03　 /　 ACCESS</small><h2>Still in development.</h2><p>Guest mode keeps your shifts local. Optional account testing is underway. Cloud backup is planned.</p>
+<div class="row"><strong>iPhone &amp; Mac</strong><span>In development · No public download yet</span></div></section>
+<section class="band faq" id="questions" aria-labelledby="faq-title">
+<div><small>04　 /　 PRIVACY &amp; ACCESS</small><h2 id="faq-title">Before you<br><em>clock in.</em></h2><a href="privacy.html">Read the privacy draft →</a></div>
+<div><details><summary>Can I use TIM offline?</summary><p>Yes. Start as a guest with a job name and hourly rate. You can track shifts without creating an account or connecting a bank.</p></details>
+<details><summary>Does signing in back up my shifts?</summary><p>No. TIM Dev tests account access only. Your records stay on your device and may be lost if you remove the app. Keep a separate copy of important records.</p></details>
+<details><summary>Why does Google show Supabase?</summary><p>Supabase handles the return from Google to TIM Dev. Google may display a Supabase project address. Enter Google credentials only on accounts.google.com. This website never asks for a password.</p></details>
+<details><summary>Where can I download TIM?</summary><p>There is no public build yet. The iPhone and Mac apps are in development. You can explore the sample shift here without installing anything.</p><a href="#preview">Explore the sample ↑</a></details></div></section></main>
+<footer><span>TIM · Time is Money</span><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a></footer>
+<dialog id="demo" aria-labelledby="choice"><form method="dialog"><button aria-label="Close preview">Close ×</button></form><small>DEMO ONLY</small><h2 id="choice">Your time, your choice.</h2><p>No login or credentials here. Explore how access works in the app.</p><button class="action" id="guest">Try guest preview</button>
+<details><summary>How Google sign-in works</summary><p>In TIM Dev, Google handles your login. Supabase returns you to TIM. Google may display <strong>a Supabase project address</strong>. Enter Google credentials only on accounts.google.com.</p></details>
+<details><summary>What about email?</summary><p>Testers can use email and password inside TIM. Signing in does not upload shifts or turn on backup.</p></details></dialog>
+<script src="tim.js"></script></html>
